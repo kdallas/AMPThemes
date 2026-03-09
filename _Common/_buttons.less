@@ -1,0 +1,58 @@
+button, .button {
+    border: 1px solid @black30pct;
+    background-color: @black30pct;
+
+    &:hover {
+        background-color: @black50pct;
+    }
+
+    &#loginButton {
+        background-color: @actionDark;
+        border: 1px solid @actionDark;
+
+        &:hover {
+            background-color: @thBg3rd;
+            border-color: @thBg3rd;
+        }
+    }
+
+    &.disabled {
+        border: 1px solid @black15pct;
+        background-color: @black15pct;
+
+        &:hover {
+            background-color: @black40pct;
+            border: 1px solid @black40pct;
+        }
+    }
+
+    &.bgRed {
+        background-color: @bgRedV2;
+        border: 1px solid @bgRedV2;
+    }
+
+    &.bgGreen {
+        background-color: @bgGreenV2;
+        border: 1px solid @bgGreenV2;
+    }
+
+    &.bgRed, &.bgGreen {
+        &:hover:not(.slideIcon) {
+            background-color: transparent;
+            background: @bgGradient;
+            border: 1px solid @black50pct;
+        }
+    }
+
+    &.slideIcon {
+        color: @white80pct;
+        font-size: 1.1em;
+        padding-inline-end: 10px;
+        padding-inline-start: 10px;
+
+        &:hover {
+            background-color: @white30pct;
+            border-color: @white30pct;
+        }
+    }
+}
